@@ -1,5 +1,9 @@
 # lowcode-engine-vue
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained. Development continues
+> in [wuchendi/lowcode-engine](https://github.com/wuchendi/lowcode-engine).
+
 Vue renderer, designer simulator, designer plugins, materials and tooling for
 [Alibaba LowCode Engine](https://github.com/alibaba/lowcode-engine), for both
 **Vue 2.7** and **Vue 3**.
